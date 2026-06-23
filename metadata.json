@@ -1,0 +1,6 @@
+{
+  "name": "Portal KSDAE",
+  "description": "Sistem informasi manajemen untuk Portal KSDAE dengan peran Admin Unit dan Super Admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
